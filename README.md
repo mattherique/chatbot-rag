@@ -64,3 +64,7 @@ Para medir a convivência dos fluxos em ECS, use RAG_TEST_TOKEN com permissão d
     .venv/bin/python -m tools.load http://127.0.0.1:8000 guia.pdf "Onde vejo minhas aulas?"
 
 A suíte local usa PostgreSQL com pgvector e substitui apenas os modelos no teste ponta a ponta. As sondas de modelos, qualidade e carga são opcionais e podem consumir tokens.
+
+## Próximas melhorias
+
+O [plano de evolução](docs/improvement-overview.md) reúne as próximas entregas de qualidade de código e CI, observabilidade e qualidade do RAG, e arquitetura.
